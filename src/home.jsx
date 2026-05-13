@@ -1,5 +1,23 @@
 import { useState, useEffect, useRef } from "react";
-import { Menu, X, Mail, GitPullRequest } from 'lucide-react'
+import { 
+  Menu, 
+  X, 
+  Mail, 
+  GitPullRequest,
+  Cat,
+  PillBottle, 
+  ClipboardPlus, 
+  ClipboardList,
+  Bot,
+  Code,
+  FileCode,
+  SquareCode,
+  CloudCog,
+  MonitorCog,
+  ChartColumnDecreasing,
+  BrickWallShield
+
+} from 'lucide-react'
 
 // ─────────────────────────────────────────────────────────────
 //  IMAGES — replace these with your own URLs or import paths
@@ -8,21 +26,35 @@ import { Menu, X, Mail, GitPullRequest } from 'lucide-react'
 const MY_PHOTO = "/prof-2.jpg";
 
 const PROJECT_IMAGES = {
-  lumina: [
-    "https://images.unsplash.com/photo-1558655146-d09347e92766?w=800&h=450&fit=crop",
-    "https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=800&h=450&fit=crop",
-    "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&h=450&fit=crop",
+  animalaccess: [
+    "/animalaccess/no1.png",
+    "/animalaccess/no2.png",
+    "/animalaccess/no3.png",
+    "/animalaccess/no4.png",
+    "/animalaccess/no5.png",
+    "/animalaccess/no6.png",
+    "/animalaccess/no7.png",
+
   ],
-  quanta: [
-    "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=450&fit=crop",
-    "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=450&fit=crop",
+  napsan: [
+    "/napsan/no5.png",
+    "/napsan/no1.png",
+    "/napsan/no2.png",
+    "/napsan/no3.png",
+    "/napsan/no4.png",
+    
   ],
-  fieldwork: [
-    "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=800&h=450&fit=crop",
-    "https://images.unsplash.com/photo-1542626991-cbc4e32524cc?w=800&h=450&fit=crop",
+  reportmaker: [
+    "/reportmaker/no1.png",
+    "/reportmaker/no2.png",
+    "/reportmaker/no3.png",
+    "/reportmaker/no4.png",
   ],
-  relay: [
-    "https://images.unsplash.com/photo-1618477388954-7852f32655ec?w=800&h=450&fit=crop",
+  todolist: [
+    "/todolist/no1.png",
+    "/todolist/no2.png",
+    "/todolist/no3.png",
+    "/todolist/no4.png",
   ],
 };
 
@@ -32,36 +64,36 @@ const cn = (...classes) => classes.filter(Boolean).join(" ");
 
 const projects = [
   {
-    id: "lumina",
-    icon: "⬡",
-    title: "Lumina Design System",
-    desc: "A scalable component library built for fast-moving product teams. Covers 60+ components, dark mode, and a11y.",
-    tags: ["React", "TypeScript", "Storybook", "CSS"],
-    images: PROJECT_IMAGES.lumina,
+    id: "animalaccess",
+    icon: <Cat size={15} />,
+    title: "Animal Access Veterinary Clinic Management System with Client Portal",
+    desc: "A scalable veterinary clinic management system with pet records, appointment booking, inventory and a pet owner portal — built for fast, efficient, and modern clinic operations.",
+    tags: ["HTML", "Tailwind", "Javascript", "Codeigniter", "MYSQL", "SMTP"],
+    images: PROJECT_IMAGES.animalaccess,
   },
   {
-    id: "quanta",
-    icon: "◈",
-    title: "Quanta Analytics",
-    desc: "Real-time data dashboard for monitoring infrastructure metrics. Built for sub-100ms render performance.",
-    tags: ["Next.js", "D3", "WebSockets", "Postgres"],
-    images: PROJECT_IMAGES.quanta,
+    id: "napsan",
+    icon: <PillBottle size={15} />,
+    title: "POS with Inventory Management System for NAPSAN Pharmacy",
+    desc: "A modern pharmacy inventory management system designed for efficient stock monitoring, sales tracking, expiration management, and streamlined daily operations.",
+    tags: ["HTML", "Tailwind", "PHP", "MYSQL", "XAMPP"],
+    images: PROJECT_IMAGES.napsan,
   },
   {
-    id: "fieldwork",
-    icon: "⬟",
-    title: "Fieldwork CMS",
-    desc: "Headless content management platform with visual block editor and API-first architecture.",
-    tags: ["Node.js", "GraphQL", "React", "S3"],
-    images: PROJECT_IMAGES.fieldwork,
+    id: "reportmaker",
+    icon: <ClipboardPlus size={15} />,
+    title: "Report Maker",
+    desc: "An automated OJT report maker that helps students create, organize, and export professional internship reports quickly and efficiently.",
+    tags: ["React.js", "Talwind", "Laravel", "MYSQL", "SMTP"],
+    images: PROJECT_IMAGES.reportmaker,
   },
   {
     id: "relay",
-    icon: "◉",
-    title: "Relay — Email SDK",
-    desc: "Open-source SDK for transactional email with template rendering and delivery tracking built-in.",
-    tags: ["TypeScript", "Handlebars", "SMTP", "CLI"],
-    images: PROJECT_IMAGES.relay,
+    icon: <ClipboardList size={15} />,
+    title: "TodoFlow",
+    desc: "A clean and responsive task management app for organizing daily activities, tracking progress, and improving productivity.",
+    tags: ["React.js", "Tailwind", "Node.js", "Express.js", "MYSQL"],
+    images: PROJECT_IMAGES.todolist,
   },
 ];
 
@@ -69,10 +101,38 @@ const skills = [
   "React.js", "Tailwind CSS", "Bootstrap CSS", "Node.js", "Native Php", "Express.js", "Codeigniter", "Laravel", "MySQL", "Github"
 ];
 
+const otherLanguages = [
+  "Python", "Java", "C++", "TypeScript"
+];
+
+const analyticsSkills = [
+  "Excel & Power Query", "SQL", "Power BI", "Data Visualization", "Statistical Analysis", "Google Sheets", "Data Cleaning"
+];
+
+const vaSkills = [
+  "Email Management", "Calendar Scheduling", "Customer Support", "Data Entry", "Social Media Management", "Project Coordination", "Administrative Support", "Google Workspace", "MS Office"
+];
+
+const itSupportSkills = [
+  "Basic Network Troubleshooting", "Windows Support", "Remote Assistance", "Hardware Setup", "Software Installation", "Cloud Services", "Cybersecurity Basics", "System Maintenance", "Basic System Administration"
+];
+
+const certifications = [
+  { name: "Learn PHP and MySQL for Web Application and Web Development", issuer: "Udemy", date: "2024", icon: <Code />, image: "/certifications/php.jpg" },
+  { name: "HTML5 & CSS3 Complete Course: Build Websites like a Pro ", issuer: "Udemy", date: "2024", icon: <FileCode />, image: "/certifications/html-css3.jpg" },
+  { name: "CSS, Bootstrap And Javascript And Python Stack Course", issuer: "Udemy", date: "2024", icon: <SquareCode />, image: "/certifications/css-b-js-py.jpg" },
+  { name: "Exploring Internet of Things with Cisco Packet Tracer", issuer: "Cisco Networking Academy", date: "2025", icon: <CloudCog />, image: "/certifications/iot.png" },
+  { name: "Operating System Support", issuer: "Cisco Networking Academy", date: "2025", icon: <MonitorCog />, image: "/certifications/oss.png" },
+  { name: "Introduction to Data Science", issuer: "Cisco Networking Academy", date: "2025", icon: <ChartColumnDecreasing />, image: "/certifications/ids.png" },
+  { name: "Cyber Threat Management", issuer: "Cisco Networking Academy", date: "2025", icon: <BrickWallShield />, image: "/certifications/ctm.png" },
+  { name: "Robotics Technology Training ", issuer: "Felta Multi-Media Inc.", date: "2025", icon: <Bot />, image: "/certifications/felta.png" },
+];
+
+
 const experience = [
-  { date: "2022 — Now", role: "Senior Frontend Engineer", company: "Vercel", desc: "Lead the dashboard infrastructure team. Own the component system used across all Vercel products." },
-  { date: "2020 — 2022", role: "Full-Stack Engineer", company: "Linear", desc: "Built core project management features. Reduced initial load time by 40% through architecture improvements." },
-  { date: "2018 — 2020", role: "UI Engineer", company: "Stripe", desc: "Contributed to the Stripe Dashboard. Worked on the payments flow and data visualization components." },
+  { date: "2022 — Now", role: "Administrative Assistant and Developer", company: "RVSANCHEZ Dressed Chicken and Meat Store and NAPSAN Pharmacy", desc: "Served as a developer and administrative assistant, managing system development, system maintenance, and daily digital operations." },
+  { date: "2026", role: "Web Developer/Support Intern", company: "BASC-DTO Office", desc: "Collaborated with fellow intern developers to develop, maintain, and refactor web-based systems, including a library survey management system and the BASC-DTO web-based management system." },
+  { date: "2024 — 2025", role: "Full-Stack Web Developer", company: "Capstone project", desc: "Developed a web-based management system with a pet owner portal for Animal Access Veterinary Clinic to streamline appointments, records, and clinic operations." },
 ];
 
 function useScrollFade() {
@@ -125,7 +185,7 @@ function Lightbox({ images, startIndex, onClose }) {
 
 export default function Homepage() {
   const [dark, setDark] = useState(false);
-  const [active, setActive] = useState("home");
+  const [active, setActive] = useState("About");
   const [menuOpen, setMenuOpen] = useState(false);
   const [lightbox, setLightbox] = useState(null);
 
@@ -143,7 +203,7 @@ export default function Homepage() {
         <span className="nav-logo">JohnGab-Dev</span>
         <div className="nav-menu">
             <div className={cn("nav-links", menuOpen && "open")}>
-                {['Projects', 'Skills', 'Experience', 'Contact'].map((id) => (
+                {['About', 'Projects', 'Skills', 'Certifications', 'Experience', 'Contact'].map((id) => (
                     <button
                     key={id}
                     className={cn("nav-link", active === id && "active")}
@@ -169,7 +229,7 @@ export default function Homepage() {
       </nav>
 
       {/* Hero */}
-      <section className="hero" id="home">
+      <section className="hero" id="About">
         <div className="hero-inner">
           <div className="hero-content">
             <div className="hero-badge">
@@ -241,6 +301,93 @@ export default function Homepage() {
           <div className="skills-grid">
             {skills.map(s => (
               <div className="skill-item" key={s}><span className="skill-dot" />{s}</div>
+            ))}
+          </div>
+        </FadeSection>
+      </section>
+
+      <div className="divider" />
+
+      {/* Other Languages */}
+      <section className="section" id="Other Languages">
+        <FadeSection>
+          <div className="section-label">Other Languages</div>
+          <h2 className="section-title">Additional programming languages</h2>
+          <p className="section-sub">Experience about the basics of other programming languages.</p>
+          <div className="skills-grid">
+            {otherLanguages.map(s => (
+              <div className="skill-item" key={s}><span className="skill-dot" />{s}</div>
+            ))}
+          </div>
+        </FadeSection>
+      </section>
+
+      <div className="divider" />
+
+      {/* Data Analytics */}
+      <section className="section" id="Data Analytics">
+        <FadeSection>
+          <div className="section-label">Data Analytics</div>
+          <h2 className="section-title">Analytics & Insights</h2>
+          <p className="section-sub">Transforming raw data into actionable insights through comprehensive analysis and visualization.</p>
+          <div className="skills-grid">
+            {analyticsSkills.map(s => (
+              <div className="skill-item" key={s}><span className="skill-dot" />{s}</div>
+            ))}
+          </div>
+        </FadeSection>
+      </section>
+
+      <div className="divider" />
+
+      {/* Virtual Assistant */}
+      <section className="section" id="Virtual Assistant">
+        <FadeSection>
+          <div className="section-label">Virtual Assistant</div>
+          <h2 className="section-title">Administrative Services</h2>
+          <p className="section-sub">Comprehensive virtual assistant support to streamline operations and enhance productivity.</p>
+          <div className="skills-grid">
+            {vaSkills.map(s => (
+              <div className="skill-item" key={s}><span className="skill-dot" />{s}</div>
+            ))}
+          </div>
+        </FadeSection>
+      </section>
+
+      <div className="divider" />
+
+      {/* IT Support */}
+      <section className="section" id="IT Support">
+        <FadeSection>
+          <div className="section-label">IT Support</div>
+          <h2 className="section-title">Technical Solutions</h2>
+          <p className="section-sub">Professional IT support and technical assistance to keep your systems running smoothly.</p>
+          <div className="skills-grid">
+            {itSupportSkills.map(s => (
+              <div className="skill-item" key={s}><span className="skill-dot" />{s}</div>
+            ))}
+          </div>
+        </FadeSection>
+      </section>
+
+      <div className="divider" />
+
+      {/* Certifications */}
+      <section className="section" id="Certifications">
+        <FadeSection>
+          <div className="section-label">Credentials</div>
+          <h2 className="section-title">Certifications</h2>
+          <p className="section-sub">Professional certifications and credentials that validate my expertise and commitment to continuous learning.</p>
+          <div className="certifications-grid">
+            {certifications.map(cert => (
+              <div className="cert-item" key={cert.name} onClick={() => setLightbox({ images: [cert.image], index: 0 })}>
+                <div className="cert-icon">{cert.icon}</div>
+                <div className="cert-content">
+                  <div className="cert-name">{cert.name}</div>
+                  <div className="cert-issuer">{cert.issuer}</div>
+                  <div className="cert-date">{cert.date}</div>
+                </div>
+              </div>
             ))}
           </div>
         </FadeSection>
