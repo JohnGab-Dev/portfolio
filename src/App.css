@@ -91,7 +91,7 @@
       display: flex; flex-direction: column; gap: 0; overflow: hidden;
       max-height: 0; transition: max-height 0.25s ease;
     }
-    .nav-links.open { max-height: 250px; }
+    .nav-links.open { max-height: 400px; }
     .nav-link { padding: 14px 16px; width: 100%; }
     .nav-link + .nav-link { border-top: 1px solid var(--border); }
     .nav-right { gap: 6px; }
@@ -111,6 +111,11 @@
     font-size: 11px; color: var(--text-muted); margin-bottom: 28px;
   }
   .hero-badge-dot { width: 6px; height: 6px; border-radius: 50%; background: #22c55e; }
+  .hero-name {
+    font-family: 'Instrument Serif', serif;
+    font-size: clamp(24px, 4vw, 36px); font-weight: 400;
+    letter-spacing: -0.02em; color: var(--text); margin-bottom: 20px;
+  }
   .hero-title {
     font-family: 'Instrument Serif', serif;
     font-size: clamp(40px, 6vw, 64px); font-weight: 400;

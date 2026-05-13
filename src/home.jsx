@@ -15,7 +15,9 @@ import {
   CloudCog,
   MonitorCog,
   ChartColumnDecreasing,
-  BrickWallShield
+  BrickWallShield,
+  Moon,
+  Sun
 
 } from 'lucide-react'
 
@@ -214,7 +216,7 @@ export default function Homepage() {
                 ))}
                 </div>
                 <div className="nav-right">
-                    <button className="theme-btn" onClick={() => setDark(!dark)}>{dark ? "☀" : "⏾"}</button>
+                    <button className="theme-btn" onClick={() => setDark(!dark)}>{dark ? <Sun size={15} /> : <Moon size={15} />}</button>
                 </div>
                 <button
                 className={cn("nav-toggle", menuOpen && "open")}
@@ -232,10 +234,12 @@ export default function Homepage() {
       <section className="hero" id="About">
         <div className="hero-inner">
           <div className="hero-content">
+            
             <div className="hero-badge">
               <span className="hero-badge-dot" />
               Available for new projects
             </div>
+            <h2 className="hero-name">Hi, I am John Gabriel Completo</h2>
             <h1 className="hero-title">
               Building reliable web applications<br />
               <em>people love to use.</em>
