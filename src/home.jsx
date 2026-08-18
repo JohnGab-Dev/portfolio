@@ -38,14 +38,6 @@ const PROJECT_IMAGES = {
     "/animalaccess/no7.png",
 
   ],
-  napsan: [
-    "/napsan/no5.png",
-    "/napsan/no1.png",
-    "/napsan/no2.png",
-    "/napsan/no3.png",
-    "/napsan/no4.png",
-    
-  ],
   reportmaker: [
     "/reportmaker/no1.png",
     "/reportmaker/no2.png",
@@ -74,14 +66,6 @@ const projects = [
     images: PROJECT_IMAGES.animalaccess,
   },
   {
-    id: "napsan",
-    icon: <PillBottle size={15} />,
-    title: "POS with Inventory Management System for NAPSAN Pharmacy",
-    desc: "A modern pharmacy inventory management system designed for efficient stock monitoring, sales tracking, expiration management, and streamlined daily operations.",
-    tags: ["HTML", "Tailwind", "PHP", "MYSQL", "XAMPP"],
-    images: PROJECT_IMAGES.napsan,
-  },
-  {
     id: "reportmaker",
     icon: <ClipboardPlus size={15} />,
     title: "Report Maker",
@@ -100,7 +84,7 @@ const projects = [
 ];
 
 const skills = [
-  "React.js", "Tailwind CSS", "Bootstrap CSS", "Node.js", "Native Php", "Express.js", "Codeigniter", "Laravel", "MySQL", "Github"
+  "React.js", "Tailwind CSS", "Node.js", "Native Php", "Express.js", "Codeigniter", "Laravel", "MySQL", "Git & Github", "WordPress"
 ];
 
 const otherLanguages = [
@@ -108,7 +92,7 @@ const otherLanguages = [
 ];
 
 const analyticsSkills = [
-  "Excel & Power Query", "SQL", "Power BI", "Data Visualization", "Statistical Analysis", "Google Sheets", "Data Cleaning"
+  "Excel & Power Query", "SQL", "Data Visualization", "Statistical Analysis", "Google Sheets", "Data Cleaning"
 ];
 
 const vaSkills = [
@@ -125,7 +109,7 @@ const certifications = [
   { name: "CSS, Bootstrap And Javascript And Python Stack Course", issuer: "Udemy", date: "2024", icon: <SquareCode />, image: "/certifications/css-b-js-py.jpg" },
   { name: "Exploring Internet of Things with Cisco Packet Tracer", issuer: "Cisco Networking Academy", date: "2025", icon: <CloudCog />, image: "/certifications/iot.png" },
   { name: "Operating System Support", issuer: "Cisco Networking Academy", date: "2025", icon: <MonitorCog />, image: "/certifications/oss.png" },
-  { name: "Introduction to Data Science", issuer: "Cisco Networking Academy", date: "2025", icon: <ChartColumnDecreasing />, image: "/certifications/ids.png" },
+  { name: "IT Customer Support Basics", issuer: "Cisco Networking Academy", date: "2026", icon: <ChartColumnDecreasing />, image: "/certifications/ids.png" },
   { name: "Cyber Threat Management", issuer: "Cisco Networking Academy", date: "2025", icon: <BrickWallShield />, image: "/certifications/ctm.png" },
   { name: "Robotics Technology Training ", issuer: "Felta Multi-Media Inc.", date: "2025", icon: <Bot />, image: "/certifications/felta.png" },
 ];
