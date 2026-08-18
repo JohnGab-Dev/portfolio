@@ -17,7 +17,8 @@ import {
   ChartColumnDecreasing,
   BrickWallShield,
   Moon,
-  Sun
+  Sun,
+  Headset
 
 } from 'lucide-react'
 
@@ -70,29 +71,29 @@ const projects = [
     icon: <ClipboardPlus size={15} />,
     title: "Report Maker",
     desc: "An automated OJT report maker that helps students create, organize, and export professional internship reports quickly and efficiently.",
-    tags: ["React.js", "Talwind", "Laravel", "MYSQL", "SMTP"],
+    tags: ["React.js", "Talwind CSS", "Laravel", "MYSQL", "SMTP"],
     images: PROJECT_IMAGES.reportmaker,
   },
   {
-    id: "relay",
+    id: "TodoFlow",
     icon: <ClipboardList size={15} />,
     title: "TodoFlow",
     desc: "A clean and responsive task management app for organizing daily activities, tracking progress, and improving productivity.",
-    tags: ["React.js", "Tailwind", "Node.js", "Express.js", "MYSQL"],
+    tags: ["React.js", "Tailwind CSS", "Express.js", "MYSQL", "Docker"],
     images: PROJECT_IMAGES.todolist,
   },
 ];
 
 const skills = [
-  "React.js", "Tailwind CSS", "Node.js", "Native Php", "Express.js", "Codeigniter", "Laravel", "MySQL", "Git & Github", "WordPress"
+  "React.js", "Tailwind CSS", "Express.js", "Codeigniter", "Laravel", "Git & Github", "WordPress"
 ];
 
 const otherLanguages = [
-  "Python", "Java", "C++", "TypeScript"
+  "HTML", "CSS", "JavaScript", "Python", "Java", "C++", "TypeScript", "PHP", "Node.js", "MySQL", "Postman", "Docker"
 ];
 
 const analyticsSkills = [
-  "Excel & Power Query", "SQL", "Data Visualization", "Statistical Analysis", "Google Sheets", "Data Cleaning"
+  "Excel & Power Query", "SQL", "Data Visualization", "Google Sheets", "Data Cleaning"
 ];
 
 const vaSkills = [
@@ -100,7 +101,7 @@ const vaSkills = [
 ];
 
 const itSupportSkills = [
-  "Basic Network Troubleshooting", "Windows Support", "Remote Assistance", "Hardware Setup", "Software Installation", "Cloud Services", "Cybersecurity Basics", "System Maintenance", "Basic System Administration"
+  "Basic Network Troubleshooting", "Windows Support", "Hardware Setup", "Software Installation", "Cloud Services", "Cybersecurity Basics", "System Maintenance", "Basic Active Directory"
 ];
 
 const certifications = [
@@ -109,14 +110,14 @@ const certifications = [
   { name: "CSS, Bootstrap And Javascript And Python Stack Course", issuer: "Udemy", date: "2024", icon: <SquareCode />, image: "/certifications/css-b-js-py.jpg" },
   { name: "Exploring Internet of Things with Cisco Packet Tracer", issuer: "Cisco Networking Academy", date: "2025", icon: <CloudCog />, image: "/certifications/iot.png" },
   { name: "Operating System Support", issuer: "Cisco Networking Academy", date: "2025", icon: <MonitorCog />, image: "/certifications/oss.png" },
-  { name: "IT Customer Support Basics", issuer: "Cisco Networking Academy", date: "2026", icon: <ChartColumnDecreasing />, image: "/certifications/ids.png" },
+  { name: "IT Customer Support Basics", issuer: "Cisco Networking Academy", date: "2026", icon: <Headset />, image: "/certifications/ITCSB.png" },
   { name: "Cyber Threat Management", issuer: "Cisco Networking Academy", date: "2025", icon: <BrickWallShield />, image: "/certifications/ctm.png" },
   { name: "Robotics Technology Training ", issuer: "Felta Multi-Media Inc.", date: "2025", icon: <Bot />, image: "/certifications/felta.png" },
 ];
 
 
 const experience = [
-  { date: "2022 — Now", role: "Administrative Assistant and Developer", company: "RVSANCHEZ Dressed Chicken and Meat Store and NAPSAN Pharmacy", desc: "Served as a developer and administrative assistant, managing system development, system maintenance, and daily digital operations." },
+  { date: "2025 — Now", role: "Freelance Developer", company: "NAPSAN Pharmacy", desc: "Develop and Maintained the NAPSAN Pharmacy's POS with Inventory Management System which supports stocks and expiry updates, and sales analytics." },
   { date: "2026", role: "Web Developer/Support Intern", company: "BASC-DTO Office", desc: "Collaborated with fellow intern developers to develop, maintain, and refactor web-based systems, including a library survey management system and the BASC-DTO web-based management system." },
   { date: "2024 — 2025", role: "Full-Stack Web Developer", company: "Capstone project", desc: "Developed a web-based management system with a pet owner portal for Animal Access Veterinary Clinic to streamline appointments, records, and clinic operations." },
 ];
@@ -284,7 +285,7 @@ export default function Homepage() {
       <section className="section" id="Skills">
         <FadeSection>
           <div className="section-label">Toolkit</div>
-          <h2 className="section-title">What I work with</h2>
+          <h2 className="section-title">Frameworks I work with</h2>
           <p className="section-sub">Technologies I reach for when building products. Always learning, never settling.</p>
           <div className="skills-grid">
             {skills.map(s => (
@@ -299,9 +300,9 @@ export default function Homepage() {
       {/* Other Languages */}
       <section className="section" id="Other Languages">
         <FadeSection>
-          <div className="section-label">Other Languages</div>
-          <h2 className="section-title">Additional programming languages</h2>
-          <p className="section-sub">Experience about the basics of other programming languages.</p>
+          <div className="section-label">Languages, Tools and Database</div>
+          <h2 className="section-title">Programming languages and Tools I use</h2>
+          <p className="section-sub">Skilled and Experienced with these technology.</p>
           <div className="skills-grid">
             {otherLanguages.map(s => (
               <div className="skill-item" key={s}><span className="skill-dot" />{s}</div>
