@@ -18,7 +18,8 @@ import {
   BrickWallShield,
   Moon,
   Sun,
-  Headset
+  Headset,
+  University
 
 } from 'lucide-react'
 
@@ -51,6 +52,14 @@ const PROJECT_IMAGES = {
     "/todolist/no3.png",
     "/todolist/no4.png",
   ],
+  PUD: [
+    "/PUD/no1.png",
+    "/PUD/no2.png",
+    "/PUD/no3.png",
+    "/PUD/no4.png",
+    "/PUD/no5.png",
+    "/PUD/no6.png",
+  ],
 };
 
 
@@ -71,7 +80,7 @@ const projects = [
     icon: <ClipboardPlus size={15} />,
     title: "Report Maker",
     desc: "An automated OJT report maker that helps students create, organize, and export professional internship reports quickly and efficiently.",
-    tags: ["React.js", "Talwind CSS", "Laravel", "MYSQL", "SMTP"],
+    tags: ["React.js", "Talwind CSS", "Laravel", "MYSQL", "SMTP", "Shadcn"],
     images: PROJECT_IMAGES.reportmaker,
   },
   {
@@ -82,6 +91,15 @@ const projects = [
     tags: ["React.js", "Tailwind CSS", "Express.js", "MYSQL", "Docker"],
     images: PROJECT_IMAGES.todolist,
   },
+  {
+    id: "PUD",
+    icon: <University size={15} />,
+    title: "University Presidential Dashboard",
+    desc: "A centralized analytics platform designed for higher education executives to monitor key institutional metrics in real time. It unifies fragmented data across enrollment, research funding, finance, and student retention into intuitive, interactive visual dashboards for strategic decision-making.",
+    tags: ["React.js", "Tailwind CSS", "Laravel", "MYSQL", 'Shadcn'],
+    images: PROJECT_IMAGES.PUD,
+  },
+  
 ];
 
 const skills = [
@@ -92,12 +110,8 @@ const otherLanguages = [
   "HTML", "CSS", "JavaScript", "Python", "Java", "C++", "TypeScript", "PHP", "Node.js", "MySQL", "Postman", "Docker"
 ];
 
-const analyticsSkills = [
-  "Excel & Power Query", "SQL", "Data Visualization", "Google Sheets", "Data Cleaning"
-];
-
 const vaSkills = [
-  "Email Management", "Calendar Scheduling", "Customer Support", "Data Entry", "Social Media Management", "Project Coordination", "Administrative Support", "Google Workspace", "MS Office"
+  "Email Management", "Calendar Scheduling", "Data Entry", "Administrative Support", "Google Workspace", "MS Office"
 ];
 
 const itSupportSkills = [
@@ -313,14 +327,16 @@ export default function Homepage() {
 
       <div className="divider" />
 
-      {/* Data Analytics */}
-      <section className="section" id="Data Analytics">
+      <div className="divider" />
+
+      {/* IT Support */}
+      <section className="section" id="IT Support">
         <FadeSection>
-          <div className="section-label">Data Analytics</div>
-          <h2 className="section-title">Analytics & Insights</h2>
-          <p className="section-sub">Transforming raw data into actionable insights through comprehensive analysis and visualization.</p>
+          <div className="section-label">IT Support</div>
+          <h2 className="section-title">Technical Solutions</h2>
+          <p className="section-sub">Professional IT support and technical assistance to keep your systems running smoothly.</p>
           <div className="skills-grid">
-            {analyticsSkills.map(s => (
+            {itSupportSkills.map(s => (
               <div className="skill-item" key={s}><span className="skill-dot" />{s}</div>
             ))}
           </div>
@@ -343,21 +359,6 @@ export default function Homepage() {
         </FadeSection>
       </section>
 
-      <div className="divider" />
-
-      {/* IT Support */}
-      <section className="section" id="IT Support">
-        <FadeSection>
-          <div className="section-label">IT Support</div>
-          <h2 className="section-title">Technical Solutions</h2>
-          <p className="section-sub">Professional IT support and technical assistance to keep your systems running smoothly.</p>
-          <div className="skills-grid">
-            {itSupportSkills.map(s => (
-              <div className="skill-item" key={s}><span className="skill-dot" />{s}</div>
-            ))}
-          </div>
-        </FadeSection>
-      </section>
 
       <div className="divider" />
 
